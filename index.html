@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Wish</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        body{
+            margin-top:70px;  
+        }
+
+        .nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:0 40px;
+            width:100%;
+            height:70px;
+            background:black;
+            color:white;
+            position:absolute;
+            top:0;
+        }
+
+        .company{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+
+        .menu{
+            display:flex;
+            align-items:center;
+            gap:40px;
+        }
+
+        .nav-but{
+            padding:8px 15px;
+            background:chartreuse;
+            border:none;
+            border-radius:20px;
+            cursor:pointer;
+        }
+
+        .box{
+            background:rgb(212, 249, 225);
+            padding:40px;
+            height:80vh;
+           
+        }
+        .img{
+            position:absolute;
+            right:50px;
+            bottom:90px;
+        }
+        .box .text{
+            width:60vw;
+            padding:60px;
+            margin-top:60px;
+            text-align: left;
+            font-size: 30px;
+        }
+        .next-box{
+            background-color: rgb(229, 245, 230);
+            height:10vh;
+            margin-top:10px;
+            padding:20px;
+        }
+        .next{
+            height:15vh;
+            background-color:  rgb(229, 245, 230);
+            text-align: center;
+            margin-top: 10px;
+            padding: 20px;
+        }
+        .boxes{
+            height:90vh;
+            background-color: rgb(229, 245, 230);
+            padding:20px;
+            display:flex;
+            gap:30px;
+        }
+        .boxes .box-1{
+            height:80vh;
+            width:30vw;
+            border-radius: 10%;
+            padding:20px;
+            background-image: url(cafe1.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin-left:30px;
+        }
+        .boxes .box-2{
+            height:80vh;
+            width:30vw;
+            border-radius: 10%;
+            padding:20px;
+            background-image: url(cafe2.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin-left:10px;
+        }
+        .boxes .box-3{
+            height:80vh;
+            width:30vw;
+            border-radius: 10%;
+            padding:20px;
+            background-image: url(cafe3.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin-right:30px;
+        }
+        .after{
+            height:10vh;
+            background-color: rgb(229, 245, 230);
+            text-align: center;
+        }
+        .but-2{
+            padding:15px;
+            background-color:chartreuse;
+            border-radius:50%;
+            height:55px;
+            width:250px;
+            font-size:20px;
+        }
+        .boxes .box-4{
+            height:60vh;
+            width:20vw;
+            border-radius: 10%;
+            padding:20px;
+            background-color:rgb(110, 209, 173);
+            margin-left:30px;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="nav">
+        <div class="company">
+            <img src="some.png" alt="logo" width="50">
+            <h3>CHAI WISH</h3>
+        </div>
+
+        <div class="menu">
+            <h3>About</h3>
+            <h3>Cafe Menu</h3>
+            <h3>Order Now</h3>
+            <button class="nav-but">Sign in</button>
+            <button class="nav-but" style="background:white;">Join now</button>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="text"><h1>India's biggest & most loved</h1>
+            <h1><b style="color:rgb(117, 209, 25)">Chai and Snacks</b> Cafe</h1>
+            <h5 style="padding-top:40px; color:rgb(52, 50, 50)">200+ cafes in Delhi, Mumbai, Banglore, Pune & more to come</h5>
+        </div>
+
+        <div class="img"><img src="Cafe.jpg" width="500" height="500"></div>
+    </div>
+    <div class="next-box">
+        <pre>Best rated cafe with <b>4.8 ★ rating </b>   |   For support and queries 📞 18600 23765                                                                                                                                           <button class="nav-but">DOWNLOAD APP</button></pre></h3>
+    </div>
+    <div class="next"><h2>Our Stores</h2>
+        <h3 style="color:rgb(133, 129, 128)">Every cafe is uniquely designed</h3>
+    </div>
+    <div class="boxes">
+        <div class="box-1"></div>
+        <div class="box-2"></div>
+        <div class="box-3"></div>
+    </div>
+    <div class="after">
+        <button class="but-2">visit nearest Chaiwish</button>
+    </div>
+    <div class="next"><h2>Our Menu</h2>
+        <h3 style="color:rgb(133, 129, 128)">Relax with our wide range of snacks</h3>
+    </div>
+    <div class="boxes" style="flex-wrap:wrap; height:130vh;">
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+        
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+        
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+
+        <div class="box-4">
+            <img src="chai.jpg" alt="" height="270" width="250"style="margin-left:10px; border-radius:20%">
+            <h2 style="padding:10px; font-family: 'Times New Roman', Times, serif;">Special adrak chai</h2>
+            <h6 style="padding:5px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Experience the most loved and exotic flavoured chai</h6>
+        </div>
+    </div>
+        
+
+</body>
+</html>
